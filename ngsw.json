@@ -1,0 +1,79 @@
+{
+  "configVersion": 1,
+  "timestamp": 1758245706966,
+  "index": "/pwa-manaco/index.csr.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/pwa-manaco/favicon.ico",
+        "/pwa-manaco/index.csr.html",
+        "/pwa-manaco/index.html",
+        "/pwa-manaco/main-XIB24F5N.js",
+        "/pwa-manaco/manifest.webmanifest",
+        "/pwa-manaco/styles-5INURTSO.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/pwa-manaco/icons/icon-128x128.png",
+        "/pwa-manaco/icons/icon-144x144.png",
+        "/pwa-manaco/icons/icon-152x152.png",
+        "/pwa-manaco/icons/icon-192x192.png",
+        "/pwa-manaco/icons/icon-384x384.png",
+        "/pwa-manaco/icons/icon-512x512.png",
+        "/pwa-manaco/icons/icon-72x72.png",
+        "/pwa-manaco/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/pwa-manaco/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/pwa-manaco/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/pwa-manaco/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/pwa-manaco/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/pwa-manaco/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/pwa-manaco/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/pwa-manaco/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/pwa-manaco/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/pwa-manaco/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/pwa-manaco/index.csr.html": "3f1ff80159e9541b9f9c2b5fa3c2b571aebdc0b8",
+    "/pwa-manaco/index.html": "db005f2702ead5c8712ef4b82d018804ece8bc48",
+    "/pwa-manaco/main-XIB24F5N.js": "dec9184e7496ed57e9834b58b133f33b89702bd1",
+    "/pwa-manaco/manifest.webmanifest": "c3142438f02db7985de2d955775105c5ed450f0d",
+    "/pwa-manaco/styles-5INURTSO.css": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
